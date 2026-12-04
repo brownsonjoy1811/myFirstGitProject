@@ -8,31 +8,29 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
 
     background: linear-gradient(
-        120deg,
+        180deg,
         #001f3f,
         #0077b6,
-        #00b4d8,
-        #48cae4,
-        #001f3f
+        #00b4d8
     );
-    
-    background-size: 400% 400%;
-    animation: gradientMove 3s ease infinite;
+
 }
 
-@keyframes gradientMove {
-    0%{
-        background-position: 0% 50%;
-    }
-   50%{
-        background-position: 100% 50%;
-    }
-    100%{
-        background-position: 0% 50%;
-    }
+h1{
+    color: white;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    z-index: 2;
 }
+
+.ocean{
+    position: absolute;
+    width: 200%;
+}
+
 
 body::selection{
     color: pink;

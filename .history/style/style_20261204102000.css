@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    background: linear-gradient(
+        180deg,
+        #001f3f,
+        #0077b6,
+        #00b4d8
+    );
+
+}
+
+
+body::selection{
+    color: pink;
+    background-color: black;
+}
