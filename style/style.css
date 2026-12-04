@@ -29,6 +29,40 @@ h1{
 .ocean{
     position: absolute;
     width: 200%;
+    height: 200%;
+    top: 60%;
+    left: -50%;
+}
+
+.wave{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 43%;
+    animation: waveMove 12s linear infinite;
+}
+
+.wave1{
+    background-color: rgba(0, 180, 216, 0.5);
+}
+
+.wave2{
+    background-color: rgba(72, 202, 228, 0.3);
+    animation-duration: 16s;
+}
+
+.wave3{
+    background-color: rgba(0, 119, 182, 0.4);
+    animation-duration: 20s;
+}
+
+@keyframes waveMove {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
 }
 
 
