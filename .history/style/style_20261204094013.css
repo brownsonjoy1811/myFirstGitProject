@@ -1,0 +1,7 @@
+*{
+    margin: ;
+}
+body::selection{
+    color: pink;
+    background-color: black;
+}
